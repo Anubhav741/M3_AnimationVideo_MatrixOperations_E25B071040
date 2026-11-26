@@ -17,12 +17,12 @@ This animation uses a campus fair budget to show what matrix entries mean and ho
 
 | Time | Scene |
 | --- | --- |
-| 0:00–0:27 | Hook — Can two tables tell us what each booth will spend? |
-| 0:27–1:14 | Read a matrix — rows, columns, dimensions and an entry |
-| 1:14–2:05 | Visual intuition — add matching entries, then double each entry |
-| 2:05–3:55 | Worked example — check dimensions and compute all four entries of the product |
-| 3:55–4:32 | Interpretation — compare the standard and discount budgets |
-| 4:32–5:00 | Recap and credits |
+| 0:00–0:22 | Hook — Can two tables tell us what each booth will spend? |
+| 0:22–1:06 | Read a matrix — rows, columns, dimensions and an entry |
+| 1:06–1:58 | Visual intuition — add matching entries, then double each entry |
+| 1:58–3:49 | Worked example — check dimensions and compute all four entries of the product |
+| 3:49–4:31 | Interpretation — animate the cost comparison and total savings |
+| 4:31–5:00 | Recap and credits |
 
 ## Reproduce the animation
 
@@ -33,7 +33,7 @@ python -m pip install -r _Code/requirements.txt
 python _Code/render.py --output _Video.mp4
 ```
 
-The render command creates the silent animation at 1920 × 1080 and 24 fps. To preview the frame at 2:51, run `python _Code/render.py --frame 171 --output preview.png`.
+The render command creates the silent animation at 1920 × 1080 and 30 fps. To preview the frame at 2:42, run `python _Code/render.py --frame 162 --output preview.png`.
 
 ## References and disclosure
 
